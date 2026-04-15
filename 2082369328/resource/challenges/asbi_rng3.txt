@@ -1,0 +1,35 @@
+"CHALLENGE" {
+	"name"	"ASBI RNG3"
+	"description"	"ASBI. Antlion guards and harder onslaught."
+
+	"convars" {
+		"asw_horde_override"							"1"
+		"asw_wanderer_override"							"1"
+		"rd_ready_mark_override"						"1"
+		"asw_sentry_friendly_fire_scale"				"1"
+		"asw_marine_ff_absorption"						"0"
+		"asw_adjust_difficulty_by_number_of_marines" 	"0"
+		"asw_batch_interval" 							"3"
+		
+		"rd_auto_kick_low_level_player"					"1"
+		
+		asw_marine_death_cam_slowdown 0
+		
+		// prespawn
+		rd_prespawn_scale 1
+		rm_prespawn_num_biomass 0
+		rm_prespawn_num_shieldbugs 2
+		rm_prespawn_num_harvesters 1
+		rm_prespawn_num_shamans 3
+		rm_prespawn_num_uber_drones 1
+		rm_prespawn_num_parasites 4
+		
+		"rd_weapon_requirement_override"		"1"
+		"rd_override_allow_rotate_camera"		"1"
+		
+		rd_drone_uber_knockdown 1
+		
+		rd_director_max_awake_aliens_for_wanderers 40
+		rd_director_max_awake_aliens_for_horde 50
+	}
+}

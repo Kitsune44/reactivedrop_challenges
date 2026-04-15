@@ -1,0 +1,124 @@
+"SpawnSet" {
+	"Name"	"ASBI Weapon Balancing RNG"
+	"Map"	"*"
+	"MinSkill"	"1"
+	"MaxSkill"	"5"
+	"MinHordeSize"	"11"
+	"MaxHordeSize"	"30"
+	"MinWanderers"	"2"
+	"MaxWanderers"	"6"
+	"MinHordeWanderers"	"1"
+	"MaxHordeWanderers"	"4"
+	"MinPrespawn"	"1"
+	"MaxPrespawn"	"3"
+	"MinPacks"	"0"
+	"MaxPacks"	"0"
+
+	"HORDE" {
+		"SelectionWeight"	"1"
+		"NPC" {
+			"AlienClass"	"asw_drone"
+		}
+	}
+	"HORDE" {
+		"SelectionWeight"	"0.0526316"
+		"NPC" {
+			"AlienClass"	"asw_parasite_defanged"
+		}
+	}
+	"HORDE" {
+		"SelectionWeight"	"0.0526316"
+		"NPC" {
+			"AlienClass"	"asw_parasite"
+		}
+	}
+	"WANDERER" {
+		"SelectionWeight"	"50"
+		"NPC" {
+			"AlienClass"	"asw_drone"
+		}
+	}
+	"WANDERER+HORDE_WANDERER" {
+		"SelectionWeight"	"2"
+		"NPC" {
+			"AlienClass"	"asw_drone_uber"
+		}
+	}
+	"WANDERER+HORDE_WANDERER" {
+		"SelectionWeight"	"2"
+		"NPC" {
+		"AlienClass"	"asw_drone_uber"
+		"VScript"	"drone_mutation_carrier"
+		}
+	}
+	"WANDERER+HORDE_WANDERER" {
+		"SelectionWeight"	"2"
+		"NPC" {
+		"AlienClass"	"asw_drone"
+		"VScript"	"drone_mutation_carrier"
+		}
+	}
+	"WANDERER+HORDE_WANDERER" {
+		"SelectionWeight"	"10"
+		"NPC" {
+			"AlienClass"	"asw_drone_jumper"
+		}
+	}
+	"WANDERER+HORDE_WANDERER" {
+		"SelectionWeight"	"15"
+		"NPC" {
+			"AlienClass"	"asw_ranger"
+		}
+	}
+	"WANDERER+HORDE_WANDERER" {
+		"SelectionWeight"	"1"
+		"NPC" {
+			"AlienClass"	"asw_parasite"
+		}
+	}
+	"WANDERER" {
+		"SelectionWeight"	"1"
+		"NPC" {
+			"AlienClass"	"asw_shieldbug"
+		}
+	}
+	"WANDERER" {
+		"SelectionWeight"	"8"
+		"NPC" {
+			"AlienClass"	"asw_boomer"
+		}
+	}
+	"WANDERER" {
+		"SelectionWeight"	"4"
+		"NPC" {
+			"AlienClass"	"asw_harvester"
+		}
+	}
+	"WANDERER" {
+		"SelectionWeight"	"3"
+		"NPC" {
+			"AlienClass"	"asw_mortarbug"
+		}
+	}
+	"WANDERER+HORDE_WANDERER" {
+		"SelectionWeight"	"0.75"
+		"NPC" {
+			"AlienClass"	"asw_shaman"
+		}
+		"NPC" {
+			"AlienClass"	"asw_shaman"
+		}
+		"NPC" {
+			"AlienClass"	"asw_shaman"
+		}
+		"NPC" {
+			"AlienClass"	"asw_shaman"
+		}
+	}
+	"PRESPAWN" {
+		"SelectionWeight"	"1"
+		"NPC" {
+		"AlienClass"	"asw_boomer"
+		}
+	}
+}

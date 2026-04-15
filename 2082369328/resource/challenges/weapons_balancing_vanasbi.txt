@@ -1,0 +1,76 @@
+"CHALLENGE" {
+	"name"	"Weapons Balancing VanASBI"
+	"description"	"VanASBI + Makes weak weapons more useful. Doesn't alter powerful weapons and extras."
+
+	"convars" {
+		"asw_horde_override"							"1"
+		"asw_wanderer_override"							"1"
+		"rd_ready_mark_override"						"1"
+		"asw_adjust_difficulty_by_number_of_marines" 	"0"
+		"asw_batch_interval" 							"3"
+		asw_marine_death_cam_slowdown 0
+		
+		"rd_auto_kick_low_level_player"					"1"
+		rd_allow_flashlight 							1
+		
+		// weapons 
+		asw_skill_accuracy_rifle_dmg_step 	1	// 1 is default
+		asw_skill_accuracy_prifle_dmg_step 	2	// 1 is default
+		asw_skill_accuracy_pdw_dmg_step 	1	// 1 is default
+		rd_rifle_dmg_base 			15	// rifles & autogun have now more dmg, but dps is still lower than minigun to not make it obsolete
+		rd_prifle_dmg_base 			15
+		rd_combat_rifle_dmg_base 	15
+		rd_heavy_rifle_dmg_base 	19
+		rd_autogun_dmg_base 		16
+		rd_railgun_dmg_base 		350
+		//rd_flamer_dmg_base 		1	 // don't change flamer for now, 2 is default dmg
+		rd_sniper_dmg_base 			300
+		rd_pdw_dmg_base 			15
+		rd_pistol_dmg_base 			35		// 3 hits to kill drone
+		rd_pistols_min_delay 		0.1		//
+		rd_shotgun_dmg_base 		105		// num_pellets 7, this can potentially kill 7 aliens in one shot, but happens rarely
+		rd_medrifle_dmg_base		15
+		asw_skill_accuracy_medrifle_dmg_step 1
+		asw_skill_grenades_dmg_base 2650	// assault rifle grenade damage can kill shieldbug
+		
+		// extra
+		rd_tesla_trap_dmg 					15
+		rd_tesla_trap_ammo 					20 // lowers duration, was 30
+		rd_tesla_trap_area_damage			1
+		rd_tesla_trap_area_damage_interval	1
+		asw_skill_grenades_hornet_dmg_base 	250	
+		asw_marine_passive_armor_scale 		0.45
+		asw_fist_passive_damage_scale 		4
+		rd_laser_mine_dmg 					2650  // let laser mine one shot shieldbugs & everything else
+		asw_skill_laser_mines_base			3
+		asw_skill_laser_mines_moderate		3
+		rd_grenades_dmg_base 				2650  // let hand grenades one shot shieldbugs & everything else
+		asw_skill_grenades_clusters_step 	0.251 // one cluster for jaeger
+		asw_gas_grenade_damage 				58 // should kill drones and rangers on asbi
+		asw_gas_grenade_duration 			20 // lowers duration, was 30
+		
+		// alien healths will be same for all difficulties
+		asw_difficulty_alien_health_step 0
+		asw_drone_health 			104
+		asw_boomer_health 			2080
+		sk_asw_buzzer_health 		78
+		asw_drone_uber_health 		1300
+		rd_mortarbug_health 		909
+		rd_parasite_defanged_health 26
+		rd_parasite_health 			65
+		asw_ranger_health 			262
+		asw_shaman_health 			153
+		rd_shieldbug_health 		2600
+		rd_harvester_health 		520
+		sk_antlionguard_health		1300
+		
+		//sk_antlion_health
+		//sk_zombie_fast_health
+		//sk_zombie_poison_health
+		//sk_zombie_health
+		
+		// prespawn
+		rd_prespawn_scale 0
+		rm_prespawn_num_biomass 0
+	}
+}
